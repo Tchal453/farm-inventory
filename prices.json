@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T04:22:45.826Z",
+  "generatedAt": "2026-12-05T14:22:50.168Z",
   "source": "Yahoo Finance (CBOT/CME/NYMEX futures, delayed ~10-20 min) + TradingView (MIAX spring wheat, delayed ~10 min) + Bank of Canada USD/CAD",
   "quotes": {
     "ZC=F": {
-      "price": 460,
+      "price": 460.25,
       "prevClose": 465,
       "currency": "USX",
       "time": "2026-12-04T19:19:59.000Z",
@@ -19,7 +19,7 @@
       "exchange": "CBOT"
     },
     "ZW=F": {
-      "price": 583,
+      "price": 584.5,
       "prevClose": 589.5,
       "currency": "USX",
       "time": "2026-12-04T19:19:58.000Z",
@@ -27,7 +27,7 @@
       "exchange": "CBOT"
     },
     "KE=F": {
-      "price": 625.25,
+      "price": 627,
       "prevClose": 633.25,
       "currency": "USX",
       "time": "2026-12-04T19:19:56.000Z",
@@ -35,7 +35,7 @@
       "exchange": "CBOT"
     },
     "ZO=F": {
-      "price": 379.5,
+      "price": 380.25,
       "prevClose": 380,
       "currency": "USX",
       "time": "2026-12-04T19:14:55.000Z",

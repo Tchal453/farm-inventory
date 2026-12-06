@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T14:22:50.168Z",
+  "generatedAt": "2026-12-06T21:52:56.186Z",
   "source": "Yahoo Finance (CBOT/CME/NYMEX futures, delayed ~10-20 min) + TradingView (MIAX spring wheat, delayed ~10 min) + Bank of Canada USD/CAD",
   "quotes": {
     "ZC=F": {
       "price": 460.25,
-      "prevClose": 465,
+      "prevClose": 460.25,
       "currency": "USX",
       "time": "2026-12-04T19:19:59.000Z",
       "name": "Corn Futures,Mar-2027",
@@ -12,7 +12,7 @@
     },
     "ZS=F": {
       "price": 1258,
-      "prevClose": 1262,
+      "prevClose": 1258,
       "currency": "USX",
       "time": "2026-12-04T19:19:59.000Z",
       "name": "Soybean Futures,Jan-2027",
@@ -20,7 +20,7 @@
     },
     "ZW=F": {
       "price": 584.5,
-      "prevClose": 589.5,
+      "prevClose": 584.5,
       "currency": "USX",
       "time": "2026-12-04T19:19:58.000Z",
       "name": "Chicago SRW Wheat Futures,Mar-2",
@@ -28,7 +28,7 @@
     },
     "KE=F": {
       "price": 627,
-      "prevClose": 633.25,
+      "prevClose": 627,
       "currency": "USX",
       "time": "2026-12-04T19:19:56.000Z",
       "name": "KC HRW Wheat Futures,Mar-2027",
@@ -36,7 +36,7 @@
     },
     "ZO=F": {
       "price": 380.25,
-      "prevClose": 380,
+      "prevClose": 380.25,
       "currency": "USX",
       "time": "2026-12-04T19:14:55.000Z",
       "name": "Oat Futures,Mar-2027",
@@ -44,7 +44,7 @@
     },
     "LE=F": {
       "price": 221.175,
-      "prevClose": 223.925,
+      "prevClose": 221.175,
       "currency": "USX",
       "time": "2026-12-04T19:04:57.000Z",
       "name": "Live Cattle Futures,Feb-2027",
@@ -52,7 +52,7 @@
     },
     "GF=F": {
       "price": 323.9,
-      "prevClose": 327.575,
+      "prevClose": 323.9,
       "currency": "USX",
       "time": "2026-12-04T19:04:58.000Z",
       "name": "Feeder Cattle Futures,Jan-2027",
@@ -60,7 +60,7 @@
     },
     "HE=F": {
       "price": 59.65,
-      "prevClose": 58.35,
+      "prevClose": 59.65,
       "currency": "USX",
       "time": "2026-12-04T19:04:59.000Z",
       "name": "Lean Hog Futures,Feb-2027",
@@ -68,7 +68,7 @@
     },
     "HO=F": {
       "price": 3.46,
-      "prevClose": 3.5901,
+      "prevClose": 3.46,
       "currency": "USD",
       "time": "2026-12-04T21:59:55.000Z",
       "name": "Heating Oil Jan 27",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:44:10.617Z",
+  "generatedAt": "2026-12-13T00:08:56.069Z",
   "source": "Yahoo Finance (CBOT/CME/NYMEX futures, delayed ~10-20 min) + TradingView (MIAX spring wheat, delayed ~10 min) + Bank of Canada USD/CAD",
   "quotes": {
     "ZC=F": {
@@ -67,10 +67,10 @@
       "exchange": "CME"
     },
     "HO=F": {
-      "price": 3.2083,
-      "prevClose": 3.3393,
+      "price": 3.2193,
+      "prevClose": 3.3501,
       "currency": "USD",
-      "time": "2026-12-11T21:59:57.000Z",
+      "time": "2026-12-11T21:59:55.000Z",
       "name": "Heating Oil Feb 27",
       "exchange": "NY Mercantile"
     },

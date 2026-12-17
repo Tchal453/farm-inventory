@@ -1,91 +1,91 @@
 {
-  "generatedAt": "2026-12-16T18:56:54.833Z",
+  "generatedAt": "2026-12-17T00:56:59.232Z",
   "source": "Yahoo Finance (CBOT/CME/NYMEX futures, delayed ~10-20 min) + TradingView (MIAX spring wheat, delayed ~10 min) + Bank of Canada USD/CAD",
   "quotes": {
     "ZC=F": {
-      "price": 438.25,
-      "prevClose": 443.75,
+      "price": 437.5,
+      "prevClose": 437.75,
       "currency": "USX",
-      "time": "2026-12-16T18:46:52.000Z",
+      "time": "2026-12-16T19:19:58.000Z",
       "name": "Corn Futures,Mar-2027",
       "exchange": "CBOT"
     },
     "ZS=F": {
-      "price": 1233.75,
-      "prevClose": 1235.5,
+      "price": 1234.5,
+      "prevClose": 1234.75,
       "currency": "USX",
-      "time": "2026-12-16T18:46:48.000Z",
+      "time": "2026-12-16T19:19:59.000Z",
       "name": "Soybean Futures,Jan-2027",
       "exchange": "CBOT"
     },
     "ZW=F": {
-      "price": 546.75,
-      "prevClose": 562.75,
+      "price": 546.25,
+      "prevClose": 546.25,
       "currency": "USX",
-      "time": "2026-12-16T18:46:30.000Z",
+      "time": "2026-12-16T19:19:59.000Z",
       "name": "Chicago SRW Wheat Futures,Mar-2",
       "exchange": "CBOT"
     },
     "KE=F": {
-      "price": 592.75,
-      "prevClose": 607.5,
+      "price": 591.5,
+      "prevClose": 591.75,
       "currency": "USX",
-      "time": "2026-12-16T18:46:52.000Z",
+      "time": "2026-12-16T19:19:55.000Z",
       "name": "KC HRW Wheat Futures,Mar-2027",
       "exchange": "CBOT"
     },
     "ZO=F": {
-      "price": 350.75,
-      "prevClose": 359.75,
+      "price": 352.75,
+      "prevClose": 353,
       "currency": "USX",
-      "time": "2026-12-16T18:46:29.000Z",
+      "time": "2026-12-16T19:15:11.000Z",
       "name": "Oat Futures,Mar-2027",
       "exchange": "CBOT"
     },
     "LE=F": {
-      "price": 218.375,
-      "prevClose": 220.1,
+      "price": 218.225,
+      "prevClose": 218.225,
       "currency": "USX",
-      "time": "2026-12-16T18:46:47.000Z",
+      "time": "2026-12-16T19:04:57.000Z",
       "name": "Live Cattle Futures,Feb-2027",
       "exchange": "CME"
     },
     "GF=F": {
-      "price": 316.075,
-      "prevClose": 319.975,
+      "price": 315.875,
+      "prevClose": 315.95,
       "currency": "USX",
-      "time": "2026-12-16T18:46:51.000Z",
+      "time": "2026-12-16T19:04:58.000Z",
       "name": "Feeder Cattle Futures,Jan-2027",
       "exchange": "CME"
     },
     "HE=F": {
-      "price": 58.1,
-      "prevClose": 59.7,
+      "price": 58.3,
+      "prevClose": 58.2,
       "currency": "USX",
-      "time": "2026-12-16T18:46:53.000Z",
+      "time": "2026-12-16T19:05:00.000Z",
       "name": "Lean Hog Futures,Feb-2027",
       "exchange": "CME"
     },
     "HO=F": {
-      "price": 3.2364,
-      "prevClose": 3.1286,
+      "price": 3.2475,
+      "prevClose": 3.2345,
       "currency": "USD",
-      "time": "2026-12-16T18:46:49.000Z",
+      "time": "2026-12-17T00:46:50.000Z",
       "name": "Heating Oil Jan 27",
       "exchange": "NY Mercantile"
     },
     "MIAX:MWE1!": {
-      "price": 6.1625,
+      "price": 6.165,
       "prevClose": 6.2175,
       "currency": "USD",
-      "time": "2026-12-16T18:56:05.000Z",
+      "time": "2026-12-16T19:19:59.000Z",
       "name": "Hard Red Spring Wheat (MW) Futures, front month",
       "exchange": "MIAX"
     }
   },
   "fx": {
-    "USDCAD": 1.4412,
-    "date": "2026-12-15",
+    "USDCAD": 1.447,
+    "date": "2026-12-16",
     "source": "Bank of Canada daily average"
   }
 }

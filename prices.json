@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T01:18:09.070Z",
+  "generatedAt": "2026-12-19T07:55:34.627Z",
   "source": "Yahoo Finance (CBOT/CME/NYMEX futures, delayed ~10-20 min) + TradingView (MIAX spring wheat, delayed ~10 min) + Bank of Canada USD/CAD",
   "quotes": {
     "ZC=F": {
-      "price": 442,
+      "price": 441.25,
       "prevClose": 441.5,
       "currency": "USX",
       "time": "2026-12-18T19:19:58.000Z",
@@ -11,15 +11,15 @@
       "exchange": "CBOT"
     },
     "ZS=F": {
-      "price": 1269.75,
+      "price": 1269,
       "prevClose": 1257.25,
       "currency": "USX",
       "time": "2026-12-18T19:19:59.000Z",
-      "name": "Soybean Futures,Jan-2027",
+      "name": "Soybean Futures,Mar-2027",
       "exchange": "CBOT"
     },
     "ZW=F": {
-      "price": 551.75,
+      "price": 550.5,
       "prevClose": 552.5,
       "currency": "USX",
       "time": "2026-12-18T19:19:57.000Z",
@@ -27,7 +27,7 @@
       "exchange": "CBOT"
     },
     "KE=F": {
-      "price": 599.25,
+      "price": 597.75,
       "prevClose": 596.5,
       "currency": "USX",
       "time": "2026-12-18T19:19:57.000Z",
@@ -35,7 +35,7 @@
       "exchange": "CBOT"
     },
     "ZO=F": {
-      "price": 354.5,
+      "price": 354.25,
       "prevClose": 353.75,
       "currency": "USX",
       "time": "2026-12-18T19:19:45.000Z",
@@ -43,7 +43,7 @@
       "exchange": "CBOT"
     },
     "LE=F": {
-      "price": 221.45,
+      "price": 221.425,
       "prevClose": 219.15,
       "currency": "USX",
       "time": "2026-12-18T19:04:57.000Z",
@@ -51,15 +51,15 @@
       "exchange": "CME"
     },
     "GF=F": {
-      "price": 312.8,
+      "price": 312.825,
       "prevClose": 312.175,
       "currency": "USX",
       "time": "2026-12-18T19:04:55.000Z",
-      "name": "Feeder Cattle Futures,Jan-2027",
+      "name": "Feeder Cattle Futures,Mar-2027",
       "exchange": "CME"
     },
     "HE=F": {
-      "price": 58.475,
+      "price": 58.375,
       "prevClose": 57.85,
       "currency": "USX",
       "time": "2026-12-18T19:04:56.000Z",
@@ -67,11 +67,11 @@
       "exchange": "CME"
     },
     "HO=F": {
-      "price": 3.3539,
+      "price": 3.3354,
       "prevClose": 3.3471,
       "currency": "USD",
       "time": "2026-12-18T21:59:58.000Z",
-      "name": "Heating Oil Jan 27",
+      "name": "Heating Oil Feb 27",
       "exchange": "NY Mercantile"
     },
     "MIAX:MWE1!": {

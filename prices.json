@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:07:46.991Z",
+  "generatedAt": "2026-12-26T20:54:26.657Z",
   "source": "Yahoo Finance (CBOT/CME/NYMEX futures, delayed ~10-20 min) + TradingView (MIAX spring wheat, delayed ~10 min) + Bank of Canada USD/CAD",
   "quotes": {
     "ZC=F": {
@@ -67,7 +67,7 @@
       "exchange": "CME"
     },
     "HO=F": {
-      "price": 3.1708,
+      "price": 3.1781,
       "prevClose": 3.1708,
       "currency": "USD",
       "time": "2026-12-24T18:44:59.000Z",
